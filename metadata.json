@@ -1,0 +1,6 @@
+{
+  "name": "KarierKu AI",
+  "description": "Platform pengembangan karier masa depan bertenaga AI untuk SMA, Mahasiswa, dan Fresh Graduate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
